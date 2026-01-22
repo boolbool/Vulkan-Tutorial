@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "31_compute_shader.dir\\Debug\\31_compute_shader.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\31_compute_shader.dir\\Debug\\vc143.pdb",
+                "31_compute_shader.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

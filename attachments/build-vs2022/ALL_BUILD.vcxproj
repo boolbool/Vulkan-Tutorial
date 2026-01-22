@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{F6D87465-BA06-352E-8915-8EA3F0EEE6E4}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindKTX.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindVulkan.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findglm.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findnlohmann_json.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findstb.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinygltf.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinyobjloader.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCXXCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeRCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeSystem.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Config.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3ConfigVersion.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-debug.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-release.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindKTX.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindVulkan.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findglm.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findnlohmann_json.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findstb.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinygltf.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinyobjloader.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCXXCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeRCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeSystem.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Config.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3ConfigVersion.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-debug.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-release.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindKTX.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindVulkan.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findglm.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findnlohmann_json.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findstb.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinygltf.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinyobjloader.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCXXCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeRCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeSystem.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Config.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3ConfigVersion.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-debug.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-release.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindKTX.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\FindVulkan.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findglm.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findnlohmann_json.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findstb.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinygltf.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMake\Findtinyobjloader.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeCXXCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeRCCompiler.cmake;H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3.31.10\CMakeSystem.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Config.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3ConfigVersion.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-debug.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets-release.cmake;H:\Vulkan\MyTesting\vcpkg\packages\glfw3_x64-windows\share\glfw3\glfw3Targets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\ZERO_CHECK.vcxproj">
+      <Project>{0F445A1F-B2BC-31D9-A673-B6ED4FD06A5C}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\00_base_code.vcxproj">
+      <Project>{218BDE7A-BF76-3582-A19D-FB64FE0EE9B8}</Project>
+      <Name>00_base_code</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\01_instance_creation.vcxproj">
+      <Project>{5A4849AC-B316-396C-A65B-30F6C446432E}</Project>
+      <Name>01_instance_creation</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\02_validation_layers.vcxproj">
+      <Project>{4BE755E4-EEB2-3D4A-8E3F-CDF61BEA1E1A}</Project>
+      <Name>02_validation_layers</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\03_physical_device_selection.vcxproj">
+      <Project>{9482589A-35A2-332D-A7F7-1A7185FDAAB5}</Project>
+      <Name>03_physical_device_selection</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\04_logical_device.vcxproj">
+      <Project>{A017A4DF-B58C-36E1-AC91-8F6E570E491E}</Project>
+      <Name>04_logical_device</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\05_window_surface.vcxproj">
+      <Project>{8F7C66A9-483E-3202-8DFC-3B289E962723}</Project>
+      <Name>05_window_surface</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\06_swap_chain_creation.vcxproj">
+      <Project>{8AFA18A2-9F5F-3631-AC38-3D938A61EB57}</Project>
+      <Name>06_swap_chain_creation</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\07_image_views.vcxproj">
+      <Project>{367B4B8C-0A17-3A12-8718-639C58A3FC71}</Project>
+      <Name>07_image_views</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\08_graphics_pipeline.vcxproj">
+      <Project>{936BC9F2-071F-3849-828C-B380B416F913}</Project>
+      <Name>08_graphics_pipeline</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\09_shader_modules.vcxproj">
+      <Project>{477B0487-FFE1-3DC2-AFBE-7C4381592BC0}</Project>
+      <Name>09_shader_modules</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\10_fixed_functions.vcxproj">
+      <Project>{D58A513B-1343-3D00-B26C-B135080CD1AE}</Project>
+      <Name>10_fixed_functions</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\12_graphics_pipeline_complete.vcxproj">
+      <Project>{CA44CA22-12A4-3860-B4E5-35C9014E505B}</Project>
+      <Name>12_graphics_pipeline_complete</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\14_command_buffers.vcxproj">
+      <Project>{5AB83B04-9CD4-3593-9BF7-62EFF2C88833}</Project>
+      <Name>14_command_buffers</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\15_hello_triangle.vcxproj">
+      <Project>{EE6AE19C-4216-393D-A9EE-C2178BD6C26F}</Project>
+      <Name>15_hello_triangle</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\16_frames_in_flight.vcxproj">
+      <Project>{E3C19A6E-A3D1-3DF1-8978-8B7403C7564E}</Project>
+      <Name>16_frames_in_flight</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\17_swap_chain_recreation.vcxproj">
+      <Project>{6B478E41-C023-3D72-B550-E9943A99362C}</Project>
+      <Name>17_swap_chain_recreation</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\18_vertex_input.vcxproj">
+      <Project>{6D434B85-CB8C-3693-8728-BA704968469A}</Project>
+      <Name>18_vertex_input</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\19_vertex_buffer.vcxproj">
+      <Project>{FC7FCD18-2C90-316E-A407-23BA9A370E32}</Project>
+      <Name>19_vertex_buffer</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\20_staging_buffer.vcxproj">
+      <Project>{4E8B5E46-1ECF-3967-AB6D-8C453799E3BC}</Project>
+      <Name>20_staging_buffer</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\21_index_buffer.vcxproj">
+      <Project>{9C582B37-1636-3495-AE6F-4ED3F0FB454E}</Project>
+      <Name>21_index_buffer</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\22_descriptor_layout.vcxproj">
+      <Project>{ABCC0175-BA35-3D88-B819-3D206D187BFB}</Project>
+      <Name>22_descriptor_layout</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\23_descriptor_sets.vcxproj">
+      <Project>{20AD77A3-C0E3-3239-AF02-42FD48CB9AB8}</Project>
+      <Name>23_descriptor_sets</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\24_texture_image.vcxproj">
+      <Project>{993F7907-8EC7-343C-BC08-876EB7DA64A0}</Project>
+      <Name>24_texture_image</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\25_sampler.vcxproj">
+      <Project>{2B735DEA-15B4-3E49-97D6-B33691044B12}</Project>
+      <Name>25_sampler</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\26_texture_mapping.vcxproj">
+      <Project>{E7C1E4F6-531A-31F5-B1D6-7516654F31AE}</Project>
+      <Name>26_texture_mapping</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\27_depth_buffering.vcxproj">
+      <Project>{1C55CC32-3E98-393C-B2CC-9CA6C484BADA}</Project>
+      <Name>27_depth_buffering</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\28_model_loading.vcxproj">
+      <Project>{562980A8-BDE9-3BEB-BF12-B98093B0E2ED}</Project>
+      <Name>28_model_loading</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\29_mipmapping.vcxproj">
+      <Project>{997E8B81-BFDD-38BD-8D0F-95DBC2DC185F}</Project>
+      <Name>29_mipmapping</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\30_multisampling.vcxproj">
+      <Project>{FE48CE5A-553C-3955-B3B7-9ECF502D4BE3}</Project>
+      <Name>30_multisampling</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\31_compute_shader.vcxproj">
+      <Project>{98722D0C-F1F1-3E1A-AB1A-8D6DC49353EA}</Project>
+      <Name>31_compute_shader</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\32_ecosystem_utilities.vcxproj">
+      <Project>{9E2E65B8-60B5-319D-A541-6EF56C5ECBF4}</Project>
+      <Name>32_ecosystem_utilities</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\33_vulkan_profiles.vcxproj">
+      <Project>{16C25BBF-97A6-3DB5-BBAA-BA5759F7B0AB}</Project>
+      <Name>33_vulkan_profiles</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\34_android.vcxproj">
+      <Project>{CD595AD5-8273-365D-BB6A-8DC669579631}</Project>
+      <Name>34_android</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\35_gltf_ktx.vcxproj">
+      <Project>{0A9D5BC4-A4D3-3A26-B297-F0CAB6C78D2A}</Project>
+      <Name>35_gltf_ktx</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\36_multiple_objects.vcxproj">
+      <Project>{54BEFFA3-413D-3D43-BCBE-1810FE4F9151}</Project>
+      <Name>36_multiple_objects</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\37_multithreading.vcxproj">
+      <Project>{7A56D8B9-426C-344A-90B9-35A6DB81D257}</Project>
+      <Name>37_multithreading</Name>
+    </ProjectReference>
+    <ProjectReference Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\38_ray_tracing.vcxproj">
+      <Project>{85B4CAE9-1E75-3007-8466-A6B931498378}</Project>
+      <Name>38_ray_tracing</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

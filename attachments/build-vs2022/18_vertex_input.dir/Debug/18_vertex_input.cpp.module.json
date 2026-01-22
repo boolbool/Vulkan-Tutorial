@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "18_vertex_input.dir\\Debug\\18_vertex_input.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\18_vertex_input.dir\\Debug\\vc143.pdb",
+                "18_vertex_input.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

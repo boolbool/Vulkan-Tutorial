@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "35_gltf_ktx.dir\\Debug\\35_gltf_ktx.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\35_gltf_ktx.dir\\Debug\\vc143.pdb",
+                "35_gltf_ktx.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

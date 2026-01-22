@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "09_shader_modules.dir\\Debug\\09_shader_modules.obj",
+            "outputs": [
+                "09_shader_modules.dir\\Debug\\09_shader_modules.cpp.ifc.dt.module.json",
+                "09_shader_modules.dir\\Debug\\09_shader_modules.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

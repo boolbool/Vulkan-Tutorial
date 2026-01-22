@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "12_graphics_pipeline_complete.dir\\Debug\\12_graphics_pipeline_complete.obj",
+            "outputs": [
+                "12_graphics_pipeline_complete.dir\\Debug\\12_graphics_pipeline_complete.cpp.ifc.dt.module.json",
+                "12_graphics_pipeline_complete.dir\\Debug\\12_graphics_pipeline_complete.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

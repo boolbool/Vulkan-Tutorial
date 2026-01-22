@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "06_swap_chain_creation.dir\\Debug\\06_swap_chain_creation.obj",
+            "outputs": [
+                "06_swap_chain_creation.dir\\Debug\\06_swap_chain_creation.cpp.ifc.dt.module.json",
+                "06_swap_chain_creation.dir\\Debug\\06_swap_chain_creation.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

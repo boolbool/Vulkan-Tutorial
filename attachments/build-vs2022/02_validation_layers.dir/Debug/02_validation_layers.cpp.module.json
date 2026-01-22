@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "02_validation_layers.dir\\Debug\\02_validation_layers.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\02_validation_layers.dir\\Debug\\vc143.pdb",
+                "02_validation_layers.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

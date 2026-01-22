@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\3391c04ee657bf3ba4e67f12ee753f3e\shaders.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\4e0065aec4a759e2f001743cc04f813c\frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\70f8df6e289f24c364d5a2e912e78132\21_index_buffer_shader.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\21_index_buffer_shader" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9AE9999D-A6C3-3001-8279-BD1255D48B3D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

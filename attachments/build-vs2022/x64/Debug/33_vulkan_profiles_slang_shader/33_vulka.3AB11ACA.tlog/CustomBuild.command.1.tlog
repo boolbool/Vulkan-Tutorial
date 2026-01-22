@@ -1,0 +1,42 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\56BA6543DA9C281157E074DF64AB04DE\SHADERS.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory 33_vulkan_profiles/shaders
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\ED2C0D5112D3EFA5EDC492620C70BD32\SLANG.SPV.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\33_vulkan_profiles\shaders
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+D:\VulkanSDK\1.4.321.1\Bin\slangc.exe H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/27_shader_depth.slang -target spirv -profile spirv_1_4+spvRayQueryKHR -emit-spirv-directly -fvk-use-entrypoint-name -entry vertMain -entry fragMain -o slang.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\70F8DF6E289F24C364D5A2E912E78132\33_VULKAN_PROFILES_SLANG_SHADER.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

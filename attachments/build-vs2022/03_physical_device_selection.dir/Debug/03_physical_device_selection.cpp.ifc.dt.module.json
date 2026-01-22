@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "03_physical_device_selection.dir\\Debug\\03_physical_device_selection.obj",
+            "outputs": [
+                "03_physical_device_selection.dir\\Debug\\03_physical_device_selection.cpp.ifc.dt.module.json",
+                "03_physical_device_selection.dir\\Debug\\03_physical_device_selection.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "16_frames_in_flight.dir\\Debug\\16_frames_in_flight.obj",
+            "outputs": [
+                "16_frames_in_flight.dir\\Debug\\16_frames_in_flight.cpp.ifc.dt.module.json",
+                "16_frames_in_flight.dir\\Debug\\16_frames_in_flight.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

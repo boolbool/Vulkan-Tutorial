@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\ff04ec832fb907dee779e4bf10c5b72e\tinygltf-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\a523c88dcdd2317643d27a48fa80de76\tinygltf-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\262b5709280f942bbca68a28a10ca315\tinygltf-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\tinygltf-subbuild\CMakeFiles\tinygltf-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0B472DA7-F3B2-3598-9895-34154D2DF870}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

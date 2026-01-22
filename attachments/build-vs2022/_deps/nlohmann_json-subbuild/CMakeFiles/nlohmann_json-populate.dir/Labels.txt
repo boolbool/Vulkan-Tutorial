@@ -1,0 +1,14 @@
+# Target labels
+ nlohmann_json-populate
+# Source files and their labels
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/nlohmann_json-populate
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/6e624c0f36959170c75ecce8c4a7bb15/nlohmann_json-populate.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/cf4bc00a4931bf74fd2d26feb61a09cf/nlohmann_json-populate-complete.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-build.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-configure.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-download.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-install.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-mkdir.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-patch.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-test.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-update.rule

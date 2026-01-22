@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "10_fixed_functions.dir\\Debug\\10_fixed_functions.obj",
+            "outputs": [
+                "10_fixed_functions.dir\\Debug\\10_fixed_functions.cpp.ifc.dt.module.json",
+                "10_fixed_functions.dir\\Debug\\10_fixed_functions.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

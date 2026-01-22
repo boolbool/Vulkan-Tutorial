@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "21_index_buffer.dir\\Debug\\21_index_buffer.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\21_index_buffer.dir\\Debug\\vc143.pdb",
+                "21_index_buffer.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

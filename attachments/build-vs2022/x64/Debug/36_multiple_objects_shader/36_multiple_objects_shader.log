@@ -1,0 +1,5 @@
+﻿  1>Generating 36_multiple_objects/shaders
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(237,5): warning MSB8065: 项“H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\eb7564a0b0aea3ab0d7ae6eaf05773f0\shaders.rule”的自定义生成成功，但尚未创建指定的输出“h:\vulkan\mytesting\vulkan-tutorial\attachments\build-vs2022\36_multiple_objects\shaders”。这可能会导致增量生成无法正常工作。
+  Compiling Shaders
+  Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): warning MSB8064: 项“H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\5ec3e02c6b76e3d8fba4c90792c220fc\frag.spv.rule”的自定义生成成功，但指定的依赖项“h:\vulkan\mytesting\vulkan-tutorial\attachments\build-vs2022\36_multiple_objects\shaders”不存在。这可能会导致增量生成无法正常工作。

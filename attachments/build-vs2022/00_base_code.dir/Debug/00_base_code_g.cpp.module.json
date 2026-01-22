@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "00_base_code.dir\\Debug\\00_base_code_g.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\00_base_code.dir\\Debug\\vc143.pdb",
+                "00_base_code.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

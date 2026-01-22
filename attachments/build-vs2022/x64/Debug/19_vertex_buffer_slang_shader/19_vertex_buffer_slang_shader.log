@@ -1,0 +1,5 @@
+﻿  1>Generating 19_vertex_buffer/shaders
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(237,5): warning MSB8065: 项“H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\4bf15fe78d22cd7bcdf3acfad115394c\shaders.rule”的自定义生成成功，但尚未创建指定的输出“h:\vulkan\mytesting\vulkan-tutorial\attachments\build-vs2022\19_vertex_buffer\shaders”。这可能会导致增量生成无法正常工作。
+  Compiling Slang Shaders
+  Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): warning MSB8064: 项“H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\eca8289ac3b8595803e7426d2e9d8bea\slang.spv.rule”的自定义生成成功，但指定的依赖项“h:\vulkan\mytesting\vulkan-tutorial\attachments\build-vs2022\19_vertex_buffer\shaders”不存在。这可能会导致增量生成无法正常工作。

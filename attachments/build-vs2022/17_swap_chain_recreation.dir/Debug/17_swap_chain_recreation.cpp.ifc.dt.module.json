@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "17_swap_chain_recreation.dir\\Debug\\17_swap_chain_recreation.obj",
+            "outputs": [
+                "17_swap_chain_recreation.dir\\Debug\\17_swap_chain_recreation.cpp.ifc.dt.module.json",
+                "17_swap_chain_recreation.dir\\Debug\\17_swap_chain_recreation.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

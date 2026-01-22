@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "15_hello_triangle.dir\\Debug\\15_hello_triangle.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\15_hello_triangle.dir\\Debug\\vc143.pdb",
+                "15_hello_triangle.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

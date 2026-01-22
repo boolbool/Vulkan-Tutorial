@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "21_index_buffer.dir\\Debug\\21_index_buffer.obj",
+            "outputs": [
+                "21_index_buffer.dir\\Debug\\21_index_buffer.cpp.ifc.dt.module.json",
+                "21_index_buffer.dir\\Debug\\21_index_buffer.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

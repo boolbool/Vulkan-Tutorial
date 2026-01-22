@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "00_base_code.dir\\Debug\\00_base_code_g.obj",
+            "outputs": [
+                "00_base_code.dir\\Debug\\00_base_code_g.cpp.ifc.dt.module.json",
+                "00_base_code.dir\\Debug\\00_base_code_g.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

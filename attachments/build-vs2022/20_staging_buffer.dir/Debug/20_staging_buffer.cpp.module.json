@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "20_staging_buffer.dir\\Debug\\20_staging_buffer.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\20_staging_buffer.dir\\Debug\\vc143.pdb",
+                "20_staging_buffer.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

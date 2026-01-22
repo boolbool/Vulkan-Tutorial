@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "07_image_views.dir\\Debug\\07_image_views.obj",
+            "outputs": [
+                "07_image_views.dir\\Debug\\07_image_views.cpp.ifc.dt.module.json",
+                "07_image_views.dir\\Debug\\07_image_views.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/nlohmann_json-populate"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/6e624c0f36959170c75ecce8c4a7bb15/nlohmann_json-populate.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/cf4bc00a4931bf74fd2d26feb61a09cf/nlohmann_json-populate-complete.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-build.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-configure.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-download.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-install.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-mkdir.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-patch.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-test.rule"
+		},
+		{
+			"file" : "H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/CMakeFiles/2ac8c63907a1f431993b463f343804aa/nlohmann_json-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"nlohmann_json-populate"
+		],
+		"name" : "nlohmann_json-populate"
+	}
+}

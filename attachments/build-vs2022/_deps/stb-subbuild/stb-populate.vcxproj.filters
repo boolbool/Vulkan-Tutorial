@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\6640b1c8f3cfbf0043d61f200f411433\stb-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\90401c5e8245031fdfaa408479cfd069\stb-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\310bc9a984b05f8f43ec1b8c961672a6\stb-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\stb-subbuild\CMakeFiles\stb-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0F5D975F-3A95-380E-B5C7-74CA626719CF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

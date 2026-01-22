@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "14_command_buffers.dir\\Debug\\14_command_buffers.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\14_command_buffers.dir\\Debug\\vc143.pdb",
+                "14_command_buffers.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

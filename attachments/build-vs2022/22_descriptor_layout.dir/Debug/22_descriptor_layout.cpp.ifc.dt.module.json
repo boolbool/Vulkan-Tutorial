@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "22_descriptor_layout.dir\\Debug\\22_descriptor_layout.obj",
+            "outputs": [
+                "22_descriptor_layout.dir\\Debug\\22_descriptor_layout.cpp.ifc.dt.module.json",
+                "22_descriptor_layout.dir\\Debug\\22_descriptor_layout.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "15_hello_triangle.dir\\Debug\\15_hello_triangle.obj",
+            "outputs": [
+                "15_hello_triangle.dir\\Debug\\15_hello_triangle.cpp.ifc.dt.module.json",
+                "15_hello_triangle.dir\\Debug\\15_hello_triangle.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

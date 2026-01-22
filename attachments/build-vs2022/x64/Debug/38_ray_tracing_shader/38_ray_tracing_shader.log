@@ -1,0 +1,5 @@
+﻿  1>Generating 38_ray_tracing/shaders
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(237,5): warning MSB8065: 项“H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\561605e3afc5778393fdc2cca6ca698e\shaders.rule”的自定义生成成功，但尚未创建指定的输出“h:\vulkan\mytesting\vulkan-tutorial\attachments\build-vs2022\38_ray_tracing\shaders”。这可能会导致增量生成无法正常工作。
+  Compiling Shaders
+  Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): warning MSB8064: 项“H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\CMakeFiles\8b944f6a13260202b903bf6f3455049a\frag.spv.rule”的自定义生成成功，但指定的依赖项“h:\vulkan\mytesting\vulkan-tutorial\attachments\build-vs2022\38_ray_tracing\shaders”不存在。这可能会导致增量生成无法正常工作。

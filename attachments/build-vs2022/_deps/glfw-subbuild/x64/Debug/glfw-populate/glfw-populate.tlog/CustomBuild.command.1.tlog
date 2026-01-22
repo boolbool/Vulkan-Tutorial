@@ -1,0 +1,150 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-DOWNLOAD.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-UPDATE.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\glfw-src
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-CONFIGURE.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-BUILD.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-INSTALL.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\7029370101131EAD41DEC93D9E67649B\GLFW-POPULATE-TEST.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\BF68E5ABD6AE2D7538474A87796D4271\GLFW-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/CMakeFiles/Debug/glfw-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKEFILES\B0B3A53183A8390B7F9F571676F327F5\GLFW-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\GLFW-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/glfw-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

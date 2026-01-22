@@ -1,0 +1,14 @@
+# Target labels
+ tinyobjloader-populate
+# Source files and their labels
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/tinyobjloader-populate
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6c88134e2d9e49dba465b60fc97e288a/tinyobjloader-populate.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/2c3907e756c69ecb6169d20ba4cfbe33/tinyobjloader-populate-complete.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-build.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-configure.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-download.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-install.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-mkdir.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-patch.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-test.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinyobjloader-subbuild/CMakeFiles/6a63201ff256448420dbbec2bf8b8cea/tinyobjloader-populate-update.rule

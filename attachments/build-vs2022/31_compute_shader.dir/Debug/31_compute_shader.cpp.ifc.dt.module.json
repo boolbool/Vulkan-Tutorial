@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "31_compute_shader.dir\\Debug\\31_compute_shader.obj",
+            "outputs": [
+                "31_compute_shader.dir\\Debug\\31_compute_shader.cpp.ifc.dt.module.json",
+                "31_compute_shader.dir\\Debug\\31_compute_shader.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

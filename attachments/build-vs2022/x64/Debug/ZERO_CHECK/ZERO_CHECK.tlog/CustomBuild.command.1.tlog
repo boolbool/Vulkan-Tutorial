@@ -1,0 +1,10 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\70F8DF6E289F24C364D5A2E912E78132\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/VulkanTutorial.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

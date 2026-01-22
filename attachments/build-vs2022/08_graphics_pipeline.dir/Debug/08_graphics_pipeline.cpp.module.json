@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "08_graphics_pipeline.dir\\Debug\\08_graphics_pipeline.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\08_graphics_pipeline.dir\\Debug\\vc143.pdb",
+                "08_graphics_pipeline.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

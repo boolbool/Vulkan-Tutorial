@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "17_swap_chain_recreation.dir\\Debug\\17_swap_chain_recreation.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\17_swap_chain_recreation.dir\\Debug\\vc143.pdb",
+                "17_swap_chain_recreation.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\990C3EC883EC693B839ACCC5D5670343\SHADERS.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory 30_multisampling/shaders
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\37EFB298B0AA3C6FDE104C2206D85B03\FRAG.SPV.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\30_multisampling\shaders
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+D:\VulkanSDK\1.4.321.1\Bin\glslangValidator.exe --target-env vulkan1.0 H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/27_shader_depth.frag H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/27_shader_depth.vert --quiet
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\70F8DF6E289F24C364D5A2E912E78132\30_MULTISAMPLING_SHADER.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

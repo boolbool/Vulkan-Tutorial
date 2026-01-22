@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "04_logical_device.dir\\Debug\\04_logical_device.obj",
+            "outputs": [
+                "04_logical_device.dir\\Debug\\04_logical_device.cpp.ifc.dt.module.json",
+                "04_logical_device.dir\\Debug\\04_logical_device.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

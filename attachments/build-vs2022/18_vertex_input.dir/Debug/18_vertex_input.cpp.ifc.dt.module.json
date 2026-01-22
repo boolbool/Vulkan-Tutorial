@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "18_vertex_input.dir\\Debug\\18_vertex_input.obj",
+            "outputs": [
+                "18_vertex_input.dir\\Debug\\18_vertex_input.cpp.ifc.dt.module.json",
+                "18_vertex_input.dir\\Debug\\18_vertex_input.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

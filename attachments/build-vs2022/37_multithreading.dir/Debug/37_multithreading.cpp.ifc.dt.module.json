@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "37_multithreading.dir\\Debug\\37_multithreading.obj",
+            "outputs": [
+                "37_multithreading.dir\\Debug\\37_multithreading.cpp.ifc.dt.module.json",
+                "37_multithreading.dir\\Debug\\37_multithreading.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "01_instance_creation.dir\\Debug\\01_instance_creation_g.obj",
+            "outputs": [
+                "01_instance_creation.dir\\Debug\\01_instance_creation_g.cpp.ifc.dt.module.json",
+                "01_instance_creation.dir\\Debug\\01_instance_creation_g.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

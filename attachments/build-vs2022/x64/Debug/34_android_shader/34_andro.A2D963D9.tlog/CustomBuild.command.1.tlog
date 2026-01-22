@@ -1,0 +1,42 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\A36DECF083D6E9914498F99C2B6DFC45\SHADERS.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory 34_android/shaders
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\5994D49A683FCA432A049D6064DD1D12\FRAG.SPV.RULE
+setlocal
+cd H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\34_android\shaders
+if %errorlevel% neq 0 goto :cmEnd
+H:
+if %errorlevel% neq 0 goto :cmEnd
+D:\VulkanSDK\1.4.321.1\Bin\glslangValidator.exe --target-env vulkan1.0 H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/27_shader_depth.frag H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/27_shader_depth.vert --quiet
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\CMAKEFILES\70F8DF6E289F24C364D5A2E912E78132\34_ANDROID_SHADER.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022 --check-stamp-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

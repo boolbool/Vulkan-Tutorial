@@ -1,0 +1,9 @@
+﻿  Building Custom Rule H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/CMakeLists.txt
+  正在扫描源以查找模块依赖项...
+  34_android.cpp
+H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\34_android.cpp(36,10): fatal  error C1083: 无法打开包括文件: “stb_image.h”: No such file or directory
+H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\34_android.cpp(36,10): error C1083: 无法打开包括文件: “stb_image.h”: No such file or directory
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(532,5): warning MSB8074: 无法读取模块依赖项文件 34_android.dir\Debug\34_android.cpp.module.json: 应为来自命名空间“”的元素“root”。。遇到名称为“”、命名空间为“”的“None”。 生成顺序可能不正确。
+  正在编译...
+  34_android.cpp
+H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\34_android.cpp(36,10): error C1083: 无法打开包括文件: “stb_image.h”: No such file or directory

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "02_validation_layers.dir\\Debug\\02_validation_layers_g.obj",
+            "outputs": [
+                "02_validation_layers.dir\\Debug\\02_validation_layers_g.cpp.ifc.dt.module.json",
+                "02_validation_layers.dir\\Debug\\02_validation_layers_g.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

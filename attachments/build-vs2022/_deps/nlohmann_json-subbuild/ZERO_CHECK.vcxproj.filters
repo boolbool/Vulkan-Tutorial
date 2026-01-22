@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="H:\Vulkan\MyTesting\Vulkan-Tutorial\attachments\build-vs2022\_deps\nlohmann_json-subbuild\CMakeFiles\6e624c0f36959170c75ecce8c4a7bb15\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3C2CA1E0-4974-3100-A94E-6BAE3E318BCE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

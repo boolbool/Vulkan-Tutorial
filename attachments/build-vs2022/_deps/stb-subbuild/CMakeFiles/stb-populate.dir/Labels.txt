@@ -1,0 +1,14 @@
+# Target labels
+ stb-populate
+# Source files and their labels
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/stb-populate
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/310bc9a984b05f8f43ec1b8c961672a6/stb-populate.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/90401c5e8245031fdfaa408479cfd069/stb-populate-complete.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-build.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-configure.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-download.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-install.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-mkdir.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-patch.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-test.rule
+H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/stb-subbuild/CMakeFiles/6640b1c8f3cfbf0043d61f200f411433/stb-populate-update.rule

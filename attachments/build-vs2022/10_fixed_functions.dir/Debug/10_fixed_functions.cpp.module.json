@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "10_fixed_functions.dir\\Debug\\10_fixed_functions.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\10_fixed_functions.dir\\Debug\\vc143.pdb",
+                "10_fixed_functions.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "05_window_surface.dir\\Debug\\05_window_surface.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\05_window_surface.dir\\Debug\\vc143.pdb",
+                "05_window_surface.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

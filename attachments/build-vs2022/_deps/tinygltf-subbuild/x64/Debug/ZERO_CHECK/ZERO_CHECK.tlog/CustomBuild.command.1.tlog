@@ -1,0 +1,10 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\TINYGLTF-SUBBUILD\CMAKEFILES\262B5709280F942BBCA68A28A10CA315\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinygltf-subbuild -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinygltf-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/tinygltf-subbuild/tinygltf-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

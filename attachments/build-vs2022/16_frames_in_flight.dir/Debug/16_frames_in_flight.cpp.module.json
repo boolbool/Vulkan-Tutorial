@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "16_frames_in_flight.dir\\Debug\\16_frames_in_flight.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\16_frames_in_flight.dir\\Debug\\vc143.pdb",
+                "16_frames_in_flight.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

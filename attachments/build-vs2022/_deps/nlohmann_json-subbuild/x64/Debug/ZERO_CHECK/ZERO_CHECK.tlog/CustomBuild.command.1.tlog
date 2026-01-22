@@ -1,0 +1,10 @@
+^H:\VULKAN\MYTESTING\VULKAN-TUTORIAL\ATTACHMENTS\BUILD-VS2022\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\6E624C0F36959170C75ECCE8C4A7BB15\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild -BH:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file H:/Vulkan/MyTesting/Vulkan-Tutorial/attachments/build-vs2022/_deps/nlohmann_json-subbuild/nlohmann_json-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

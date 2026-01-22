@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "01_instance_creation.dir\\Debug\\01_instance_creation.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\01_instance_creation.dir\\Debug\\vc143.pdb",
+                "01_instance_creation.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "22_descriptor_layout.dir\\Debug\\22_descriptor_layout.obj",
+            "outputs": [
+                "H:\\Vulkan\\MyTesting\\Vulkan-Tutorial\\attachments\\build-vs2022\\22_descriptor_layout.dir\\Debug\\vc143.pdb",
+                "22_descriptor_layout.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

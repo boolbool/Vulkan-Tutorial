@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "36_multiple_objects.dir\\Debug\\36_multiple_objects.obj",
+            "outputs": [
+                "36_multiple_objects.dir\\Debug\\36_multiple_objects.cpp.ifc.dt.module.json",
+                "36_multiple_objects.dir\\Debug\\36_multiple_objects.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

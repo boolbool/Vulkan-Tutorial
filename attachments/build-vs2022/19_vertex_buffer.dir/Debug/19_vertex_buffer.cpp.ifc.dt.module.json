@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "19_vertex_buffer.dir\\Debug\\19_vertex_buffer.obj",
+            "outputs": [
+                "19_vertex_buffer.dir\\Debug\\19_vertex_buffer.cpp.ifc.dt.module.json",
+                "19_vertex_buffer.dir\\Debug\\19_vertex_buffer.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
